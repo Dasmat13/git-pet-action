@@ -181,9 +181,9 @@
         <circle cx="877.0384615384615" cy="181" r="0.8" fill="#fff"/>
       
   
-        <line x1="891.3461538461538" y1="210" x2="891.3461538461538" y2="191" stroke="#78e08f" stroke-width="1.5" stroke-linecap="round"/>
-        <circle class="plant" cx="891.3461538461538" cy="191" r="4" fill="#f1c40f"/>
-        <circle cx="891.3461538461538" cy="191" r="1.5" fill="#fff"/>
+        <line x1="891.3461538461538" y1="210" x2="891.3461538461538" y2="190" stroke="#78e08f" stroke-width="1.5" stroke-linecap="round"/>
+        <circle class="plant" cx="891.3461538461538" cy="190" r="4" fill="#e67e22"/>
+        <circle cx="891.3461538461538" cy="190" r="1.5" fill="#fff"/>
       
 
   <!-- Dirt / Grass Ground bed -->
@@ -338,7 +338,7 @@
     <!-- Fun Meter (Stars) -->
     <text x="8" y="30" font-family="monospace" font-size="8" fill="#fff" opacity="0.8">PLAY  [███░░]</text>
     <!-- Health Meter (Streak) -->
-    <text x="8" y="44" font-family="monospace" font-size="8" fill="#fff" opacity="0.8">HEALTH[█░░░░]</text>
+    <text x="8" y="44" font-family="monospace" font-size="8" fill="#fff" opacity="0.8">HEALTH[██░░░]</text>
   </g>
   
 
